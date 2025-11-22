@@ -1,0 +1,10 @@
+appname               = LoCyanFrp
+version               = 1.0.0
+display_name          = LoCyanFrp
+desc                  = app-description
+arch                  = x86_64
+source                = thirdparty
+maintainer            = YanMo. KuoHu
+distributor           = LoCyanTeam
+desktop_uidir         = ui
+desktop_applaunchname = LoCyanFrp.Application

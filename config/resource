@@ -1,0 +1,28 @@
+{
+    "data-share":
+    {
+        "shares":
+        [
+            {
+                "name": "LoCyanFrp",
+                "permission":
+                {
+                    "rw":
+                    [
+                        "LoCyanFrp"
+                    ]
+                }
+            },
+            {
+                "name": "LoCyanFrp/data",
+                "permission":
+                {
+                    "rw":
+                    [
+                        "LoCyanFrp"
+                    ]
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "stepTitle": "运行配置",
+    "items": [
+      {
+        "type": "text",
+        "field": "wizard_token",
+        "label": "访问密钥",
+        "initValue": "d7b2d2ddc3120c22403922544bd71953",
+        "rules": [
+          {
+            "required": true,
+            "message": "请输入访问密钥"
+          },
+          {
+            "len": 32,
+            "message": "访问密钥应为 32 个字符"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "field": "wizard_id",
+        "label": "隧道 ID",
+        "initValue": "150816",
+        "rules": [
+          {
+            "required": true,
+            "message": "请输入隧道 ID"
+          },
+          {
+            "pattern": "^[0-9]+$",
+            "message": "只能包含数字"
+          }
+        ]
+      }
+    ]
+  }
+]
